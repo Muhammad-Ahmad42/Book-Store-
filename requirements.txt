@@ -1,0 +1,8 @@
+we need cloudinary to save the images
+
+
+
+//mobile 
+npx expo install expo-image
+storyset to downloads the images
+use render.com to deploy api
